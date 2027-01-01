@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Triforge": {
+      "commandName": "Executable",
+      "executablePath": "C:\\Users\\redem\\Desktop\\triforge modding\\GoldenHandgun\\.triforge\\Game\\Triforge.exe",
+      "commandLineArgs": "--debug --panel --mods \"C:\\Users\\redem\\Desktop\\triforge modding\\GoldenHandgun\\.triforge\\Mods\" --build \"C:\\Users\\redem\\Desktop\\triforge modding\\GoldenHandgun\\GoldenHandgun.csproj\" --build-config Release",
+      "workingDirectory": "C:\\Users\\redem\\Desktop\\triforge modding\\GoldenHandgun\\.triforge\\Game"
+    }
+  }
+}
