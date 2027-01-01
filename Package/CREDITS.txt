@@ -9,6 +9,17 @@ License: Commercial and non-commercial use allowed. Use these icons in games,
 apps and interactive projects. You may not resell, redistribute, or repackage
 the icon set itself, including converted versions.
 
+The gun's picture keeps this license of AuraSoft: it is not under the MIT
+license of the mod's code.
+
+Bullet pictures
+---------------
+rifle_bullet.png: AuraSoft, from the same page and under the same license as
+the gun.
+bullet_firing2.png (the bullet beside the ammo count): the same bullet of
+AuraSoft, lying on its side.
+bullet_firing.png (the shot): drawn by Cisco.
+
 Musket firing sound
 -------------------
 “musket.wav” by fennelliott, Freesound sound 347647.
