@@ -1,0 +1,19 @@
+Golden Musket credits
+=====================
+
+Gun sprite
+----------
+AuraSoft (Aura Game Studio)
+Source: https://auragamestudio.itch.io/pixel-art-gun-icons-16x16
+Permission: the source project states that the asset may be included in games.
+License
+Commercial and non-commercial use allowed. Use these icons in games, apps and interactive projects. You may not resell, redistribute or repackage the icon set itself — including converted
+
+
+Musket firing sound
+-------------------
+“musket.wav” by fennelliott, Freesound sound 347647.
+The included musket_shot.wav and musket_shot_3x.wav are speed-edited variants.
+License: Creative Commons Zero 1.0 (CC0 1.0)
+Source: https://freesound.org/people/fennelliott/sounds/347647/
+License text: https://creativecommons.org/publicdomain/zero/1.0/
